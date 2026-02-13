@@ -1,0 +1,16 @@
+sites:
+  sympla:
+    # URL de LISTA (use a página que você mostrou no print, onde aparece vários eventos)
+    list_url: "https://www.sympla.com.br/eventos/corrida-de-rua"
+
+    # pega os links dos cards de evento
+    # (o href geralmente vem como /evento/..., então isso funciona bem)
+    list_item_link_selector: 'a[href^="/evento/"]'
+
+    # página do EVENTO (por enquanto, bem genérico)
+    event_name_selector: "h1"
+
+    # deixa vazio por enquanto até você me mandar o HTML/print do elemento da data
+    event_date_selector: ""
+
+    organizer_selector: 'a[href*="/produtor/"]'
